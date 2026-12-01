@@ -1,5 +1,6 @@
 html {
   font-family: "Roboto", sans-serif;
+  font-weight: 400;
 }
 
 /* * {
@@ -10,10 +11,12 @@ a,
 button {
   transition: opacity 0.3s ease;
 }
+
 a:hover,
 button:hover {
   opacity: 0.6;
 }
+
 .lending {
   max-width: 1480px;
   padding: 0 20px;
@@ -28,7 +31,6 @@ button:hover {
   color: rgba(241, 211, 185, 1);
   padding: 10px 0;
   font-size: 17px;
-  font-weight: 400;
   text-align: center;
 }
 
@@ -52,7 +54,6 @@ button:hover {
 .nav-items a {
   color: rgba(180, 96, 77, 1);
   font-size: 18px;
-  font-weight: 400;
 }
 
 .nav-logo {
@@ -70,7 +71,6 @@ button:hover {
 .account-h4 {
   color: rgba(180, 95, 77, 1);
   font-size: 14px;
-  font-weight: 400;
 }
 
 .account-img {
@@ -82,8 +82,6 @@ button:hover {
 .account-number {
   color: rgba(180, 96, 77, 1);
   font-size: 15px;
-  font-weight: 400;
-
 }
 
 .baner {
@@ -106,9 +104,70 @@ button:hover {
   width: 128px;
   height: 48px;
   font-size: 17px;
-  font-weight: 400;
-  
   text-transform: uppercase;
+}
+
+.ready {
+  padding: 73px 0 71px 0;
+  background: rgba(169, 174, 141, 1);
+}
+
+.ready-text {
+  padding: 0 20px;
+  max-width: 1340px;
+  margin: 0 auto;
+  color: rgba(246, 244, 236, 1);
+}
+
+.ready-h3 {
+  font-size: 18px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.ready-h2 {
+  font-size: 33px;
+  margin-bottom: 37px;
+}
+
+.ready a {
+  font-size: 16px;
+}
+
+.bottle {
+  background: rgba(255, 255, 255, 1);
+}
+
+.bottle-h2 {
+  text-align: center;
+  font-size: 23px;
+  padding: 44px 0;
+  text-transform: capitalize;
+}
+
+.bottle-cards {
+  margin: 0 auto;
+  display: flex;
+  gap: 80px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.bottle-card {
+  max-width: 380px;
+  width: 100%;
+}
+
+.card-img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.card-h3 {
+  text-transform: uppercase;
+  font-size: 18px;
+  margin-bottom: 4px;
 }
 
 @media screen and (max-width: 1500px) {}
@@ -117,24 +176,29 @@ button:hover {
   .nav-items {
     grid-area: items;
   }
+
   .nav-logo {
     grid-area: logo;
   }
+
   .nav-account {
     grid-area: account;
   }
+
   .nav {
-    grid-template-areas: 
-    "logo logo"
-    "items account";
+    grid-template-areas:
+      "logo logo"
+      "items account";
     grid-template-columns: 1fr 1fr;
     grid-template-rows: auto auto;
     justify-items: center;
     gap: 20px;
   }
+
   .nav-items {
     justify-self: start;
   }
+
   .nav-account {
     justify-self: end;
   }
@@ -144,44 +208,56 @@ button:hover {
   .nav {
     grid-template-columns: 1fr;
     grid-template-rows: auto auto auto;
-    grid-template-areas: 
-    "logo"
-    "items"
-    "account";
+    grid-template-areas:
+      "logo"
+      "items"
+      "account";
   }
-  .nav-items, .nav-account {
+
+  .nav-items,
+  .nav-account {
     justify-self: center;
   }
+
   .nav-account {
     justify-content: center;
   }
+
+  .ready-text {
+    text-align: center;
+  }
 }
+
 @media screen and (max-width: 576px) {
   .baner {
     height: 300px;
   }
+
   .baner button {
     width: 111px;
     height: 29px;
     font-size: 14px;
-}
-.nav-items ul {
+  }
+
+  .nav-items ul {
     flex-wrap: wrap;
     justify-content: center;
-}
+  }
 }
 
 @media screen and (max-width: 360px) {
   .nav-items ul {
-  flex-direction: column;
-  gap: 20px;
-}
-.nav-items {
-  padding-left: 0;
-}
-.nav-account {
-  padding-right: 0;
-}
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-items {
+    padding-left: 0;
+  }
+
+  .nav-account {
+    padding-right: 0;
+  }
 }
 
 @media screen and (max-width: 280px) {}
