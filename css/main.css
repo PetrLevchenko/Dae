@@ -136,6 +136,7 @@ button:hover {
 
 .bottle {
   background: rgba(255, 255, 255, 1);
+  margin-bottom: 81px;
 }
 
 .bottle-h2 {
@@ -168,6 +169,44 @@ button:hover {
   text-transform: uppercase;
   font-size: 18px;
   margin-bottom: 4px;
+}
+
+.warmth {
+  padding: 24px 0 50px 0;
+}
+
+.warmth-inner {
+  max-width: 1220px;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+}
+
+.warmth-inner img {
+  width: 100%;
+  object-fit: cover;
+  aspect-ratio: 1220 / 414;
+}
+
+.warmth-content {
+  position: absolute;
+  width: 100%;
+  transform: translateY(-100%);
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  background-color: rgba(223, 155, 122, 1);
+  gap: 30px;
+  color: rgba(246, 244, 236, 1);
+}
+
+.warmth-h3 {
+  font-size: 20px;
+  text-transform: uppercase;
+}
+
+.warmth-content a {
+  font-size: 18px;
 }
 
 @media screen and (max-width: 1500px) {}
@@ -224,6 +263,16 @@ button:hover {
   }
 
   .ready-text {
+    text-align: center;
+  }
+
+  .warmth-content {
+    position: static;
+    transform: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
     text-align: center;
   }
 }
