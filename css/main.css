@@ -3,9 +3,7 @@ html {
   font-weight: 400;
 }
 
-/* * {
-  outline: 1px solid red;
-} */
+/* * {outline: 1px solid red;} */
 
 a,
 button {
@@ -209,6 +207,61 @@ button:hover {
   font-size: 18px;
 }
 
+.meeting {
+  background: rgba(241, 211, 185, 1);
+  padding: 61px 0;
+}
+
+.meeting-wrap {
+  padding: 0 20px;
+  margin: 0 auto;
+  max-width: 1188px;
+}
+
+.meeting-items {
+  margin-left: 37px;
+  display: grid;
+  grid-template-columns: auto auto;
+  width: 100%;
+}
+
+.meeting-img {
+  max-width: 632px;
+  width: 100%;
+  height: auto;
+}
+
+.meeting-text {
+  position: relative;
+  left: -50px;
+  z-index: 2;
+  padding: 60px 50px 50px;
+  background: rgba(248, 248, 248, 1);
+  color: rgba(180, 95, 77, 1);
+  max-width: 518px;
+  width: 100%;
+  transform: translateY(40px);
+  align-self: center;
+}
+
+.meeting-h3 {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 28px;
+}
+
+.meeting-p {
+  max-width: 416px;
+  width: 100%;
+  font-size: 19px;
+  margin-bottom: 42px;
+  line-height: 1.6;
+}
+
+.meeting-text a {
+  font-size: 16px;
+}
+
 @media screen and (max-width: 1500px) {}
 
 @media screen and (max-width: 1040px) {
@@ -240,6 +293,25 @@ button:hover {
 
   .nav-account {
     justify-self: end;
+  }
+
+  .meeting-items {
+    grid-template-columns: auto;
+    grid-template-rows: auto auto;
+    gap: 20px;
+    margin-left: 0;
+    justify-items: center;
+  }
+
+  .meeting-text {
+    position: static;
+    transform: none;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .meeting-p {
+    max-width: 100%;
   }
 }
 
