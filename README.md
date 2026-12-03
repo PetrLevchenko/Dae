@@ -4,15 +4,14 @@
 
 ## 🚀 Демо
 
-<a href="https://petrlevchenko.github.io/CloudBudget/">
+<a href="https://petrlevchenko.github.io/Dae/">
   <img src="https://github.com/PetrLevchenko/Dae/blob/main/img/preview.png?raw=true" alt="Превью проекта" width="400">
 </a>
 
 ## 🛠 Технологии
 * HTML5 (семантическая верстка)
 * CSS3 (Flexbox, медиазапросы, адаптив)
-* Методология БЭМ (для именования классов)
-* Figma (для верстки по макету)
+* Pixso (для верстки по макету)
 
 ## 📱 Адаптивность
 Сайт корректно отображается на:
