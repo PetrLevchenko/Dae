@@ -3,8 +3,6 @@ html {
   font-weight: 400;
 }
 
-/* * {outline: 1px solid red;} */
-
 a,
 button {
   transition: opacity 0.3s ease;
@@ -103,6 +101,14 @@ button:hover {
   height: 48px;
   font-size: 17px;
   text-transform: uppercase;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.baner button:hover {
+  background-color: rgba(150, 75, 60, 1);
+  /* Темнее */
+  transform: translate(-50%, -50%) scale(1.05);
+  /* Легкое увеличение */
 }
 
 .ready {
@@ -262,6 +268,141 @@ button:hover {
   font-size: 16px;
 }
 
+.follow-h2 {
+  color: rgba(0, 0, 0, 1);
+  font-size: 23px;
+  text-align: center;
+  text-transform: capitalize;
+  padding: 28px 0 50px;
+}
+
+.follow-items {
+  display: flex;
+  gap: 10px;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.follow-item {
+  max-width: 231px;
+  width: 100%;
+  aspect-ratio: 231 / 167;
+  overflow: hidden;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  transition: background-size 0.5s ease;
+}
+
+.follow-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+  /* Легкое затемнение */
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.follow-item:hover {
+  background-size: 110% auto;
+  /* Увеличение при наведении */
+}
+
+.follow-item1 {
+  background-image: url(../img/follow1.png);
+}
+
+.follow-item2 {
+  background-image: url(../img/follow2.png);
+}
+
+.follow-item3 {
+  background-image: url(../img/follow3.png);
+}
+
+.follow-item4 {
+  background-image: url(../img/follow4.png);
+}
+
+.follow-item5 {
+  background-image: url(../img/follow5.png);
+}
+
+.follow-item6 {
+  background-image: url(../img/follow6.png);
+}
+
+.footer {
+  background: rgba(246, 244, 236, 1);
+  border-top: 3px solid rgba(241, 211, 185, 1);
+}
+
+.footer-items {
+  max-width: 1380px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 67px 20px;
+}
+
+.footer-items-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 138px;
+  flex-wrap: wrap;
+  gap: 60px;
+}
+
+.footer-items-top-links {
+  color: rgba(180, 95, 77, 1);
+  font-size: 13px;
+  display: flex;
+  gap: 20px;
+  max-width: 309px;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.footer-items-top-links-left ul,
+.footer-items-top-links-right ul {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  max-width: 201px;
+  width: 100%;
+}
+
+.footer-items-top-right {
+  max-width: 536px;
+  width: 100%;
+  color: rgba(193, 124, 108, 1);
+}
+
+.footer-items-top-right address {
+  font-size: 14px;
+}
+
+.footer-items-top-right-h3 {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.footer-items-top-right-p {
+  font-size: 14px;
+}
+
+.footer-down-p {
+  color: rgba(193, 124, 108, 1);
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-down-p:hover {
+  color: rgba(150, 75, 60, 1);
+}
+
 @media screen and (max-width: 1500px) {}
 
 @media screen and (max-width: 1040px) {
@@ -347,6 +488,15 @@ button:hover {
     gap: 20px;
     text-align: center;
   }
+
+  .footer-items-top {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-items-top-right {
+    text-align: center;
+  }
 }
 
 @media screen and (max-width: 576px) {
@@ -379,6 +529,14 @@ button:hover {
   .nav-account {
     padding-right: 0;
   }
-}
 
-@media screen and (max-width: 280px) {}
+  .footer-items-top-links {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-items-top-links-left ul,
+  .footer-items-top-links-right ul {
+    align-items: center;
+  }
+}
