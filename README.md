@@ -20,5 +20,5 @@
 * Мобильных устройствах (от 360px до 560px)
 
 ## 📦 Как запустить локально
-1. Склонируйте репозиторий: `git clone https://github.com/PetrLevchenko/CloudBudget.git`
+1. Склонируйте репозиторий: `git clone https://github.com/PetrLevchenko/Dae.git`
 2. Откройте файл `index.html` в браузере (или через Live Server в VS Code).
